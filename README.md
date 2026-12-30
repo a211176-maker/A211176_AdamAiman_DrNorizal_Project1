@@ -26,7 +26,3 @@ Students often having a hard time to track their money and where did they spent 
 1. Clone this repository and open the folder in Android Studio.
 2. Let Gradle sync finish.
 3. Run the app on a device or emulator with Android 7.0 (API 24) or newer.
-
-## Acknowledgements
-
-This README was drafted with help from Claude, an AI assistant by Anthropic.
